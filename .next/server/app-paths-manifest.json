@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/universities/program/page": "app/universities/program/page.js",
+  "/career/diagnostics/page": "app/career/diagnostics/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/universities/page": "app/universities/page.js"
+}

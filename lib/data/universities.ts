@@ -1,0 +1,123 @@
+import type { University, Program } from "@/lib/types";
+
+export const PROGRAMS: Program[] = [
+  {
+    id: "msu-cs",
+    universityId: "msu",
+    name: "Computer Science",
+    field: "Computer Science",
+    degree: "Bachelor",
+    requirements: {
+      examSubjects: ["Mathematics", "Russian", "Informatics"],
+      minScores: { Mathematics: 75, Russian: 70, Informatics: 70 },
+      description: "Mathematics, Russian, Informatics. Minimum scores vary by year.",
+    },
+    duration: "4 years",
+    tags: ["tech", "programming"],
+  },
+  {
+    id: "msu-data",
+    universityId: "msu",
+    name: "Applied Mathematics and Data Science",
+    field: "Data Science",
+    degree: "Bachelor",
+    requirements: {
+      examSubjects: ["Mathematics", "Russian", "Physics"],
+      minScores: { Mathematics: 80, Russian: 70, Physics: 65 },
+      description: "Mathematics (profile), Russian, Physics.",
+    },
+    duration: "4 years",
+    tags: ["data", "analytics"],
+  },
+  {
+    id: "hse-cs",
+    universityId: "hse",
+    name: "Software Engineering",
+    field: "Software Engineering",
+    degree: "Bachelor",
+    requirements: {
+      examSubjects: ["Mathematics", "Russian", "Informatics"],
+      minScores: { Mathematics: 78, Russian: 72, Informatics: 72 },
+      description: "Mathematics, Russian, Informatics.",
+    },
+    duration: "4 years",
+    tags: ["tech", "software"],
+  },
+  {
+    id: "hse-psych",
+    universityId: "hse",
+    name: "Psychology",
+    field: "Psychology",
+    degree: "Bachelor",
+    requirements: {
+      examSubjects: ["Biology", "Mathematics", "Russian"],
+      minScores: { Biology: 70, Mathematics: 65, Russian: 70 },
+      description: "Biology, Mathematics, Russian.",
+    },
+    duration: "4 years",
+    tags: ["psychology", "social"],
+  },
+  {
+    id: "hse-design",
+    universityId: "hse",
+    name: "Design",
+    field: "Design",
+    degree: "Bachelor",
+    requirements: {
+      examSubjects: ["Russian", "Literature", "Creative exam"],
+      minScores: { Russian: 70 },
+      description: "Russian, Literature, creative exam (portfolio).",
+    },
+    duration: "4 years",
+    tags: ["design", "creativity"],
+  },
+  {
+    id: "spbu-cs",
+    universityId: "spbu",
+    name: "Informatics",
+    field: "Computer Science",
+    degree: "Bachelor",
+    requirements: {
+      examSubjects: ["Mathematics", "Russian", "Informatics"],
+      minScores: { Mathematics: 75, Russian: 70, Informatics: 70 },
+      description: "Mathematics, Russian, Informatics.",
+    },
+    duration: "4 years",
+    tags: ["tech", "programming"],
+  },
+  {
+    id: "spbu-psych",
+    universityId: "spbu",
+    name: "Clinical Psychology",
+    field: "Psychology",
+    degree: "Bachelor",
+    requirements: {
+      examSubjects: ["Biology", "Mathematics", "Russian"],
+      minScores: { Biology: 72, Mathematics: 65, Russian: 70 },
+      description: "Biology, Mathematics, Russian.",
+    },
+    duration: "4 years",
+    tags: ["psychology", "clinical"],
+  },
+  {
+    id: "mipt-cs",
+    universityId: "mipt",
+    name: "Applied Mathematics and Physics",
+    field: "Engineering",
+    degree: "Bachelor",
+    requirements: {
+      examSubjects: ["Mathematics", "Physics", "Russian"],
+      minScores: { Mathematics: 85, Physics: 80, Russian: 70 },
+      description: "Mathematics, Physics, Russian. High competition.",
+    },
+    duration: "4 years",
+    tags: ["engineering", "physics"],
+  },
+];
+
+export const UNIVERSITIES: University[] = [
+  { id: "msu", name: "Lomonosov Moscow State University", city: "Moscow", region: "Moscow", programs: ["msu-cs", "msu-data"] },
+  { id: "hse", name: "Higher School of Economics", city: "Moscow", region: "Moscow", programs: ["hse-cs", "hse-psych", "hse-design"] },
+  { id: "spbu", name: "Saint Petersburg State University", city: "Saint Petersburg", region: "Saint Petersburg", programs: ["spbu-cs", "spbu-psych"] },
+  { id: "mipt", name: "Moscow Institute of Physics and Technology", city: "Moscow", region: "Moscow", programs: ["mipt-cs"] },
+];
